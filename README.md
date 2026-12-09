@@ -2,6 +2,10 @@
 
 Clean-room rerun and four-gate stress-testing harness for quantitative trading strategy papers on `arXiv` (`q-fin.PM`, `q-fin.TR`, `q-fin.MF`), released under the MIT License by [Murdarch](https://murdarch.com).
 
+- **Research report (Signal Cabinet):** [`murdarch.com/reports/qfin-audit/`](https://murdarch.com/reports/qfin-audit/)
+- **Working paper (`alphaXiv` AI Track):** [`alphaxiv.org/abs/2612.qfin-audit-executable-finance-literature-auditing`](https://www.alphaxiv.org/abs/2612.qfin-audit-executable-finance-literature-auditing)
+- **5-part SQL companion series (`stockql.ai`):** [*Building Your Backtest Bozo Filter*](https://stockql.ai/blog/building-your-backtest-bozo-filter.html) · [Lane A (ETF Regime Allocation)](https://stockql.ai/blog/qfin-audit-lane-a-etf-regime-allocation.html) · [Lane B (Factor & Sector Rotation)](https://stockql.ai/blog/qfin-audit-lane-b-factor-and-sector-rotation.html) · [Lane C (US Equity Cross-Section)](https://stockql.ai/blog/qfin-audit-lane-c-us-equity-cross-section.html) · [Lane D (Futures Roll Traps)](https://stockql.ai/blog/qfin-audit-lane-d-futures-roll-traps.html)
+
 ## What This Repository Does
 
 Most automated evaluations of quantitative finance papers either check corporate-finance regression tables or grade LLM paper text without running a backtest. `qfin-audit` **executes 15 recent `arXiv` trading strategies** (`#1–#15`) on SHA-256-pinned market, Treasury/FRED, Ken French, and SEC EDGAR series — plus a clean-room 27-root backward-Panama and individual-contract rollover state machine (`qfin_audit/dtn_futures_rolls.py`) constructed across `6,990` commercial futures contract histories (`4.27M` daily bars) — and decomposes every strategy across four sequential gates:
@@ -36,4 +40,4 @@ PYTHONPATH=. python3 run_lane_d_dtn_upgrade.py --dtn-dir /path/to/dtn-contracts
 
 ## License
 
-MIT License. See [`LICENSE`](LICENSE).
+MIT License. See [`LICENSE`](LICENSE). Built by [Murdarch](https://murdarch.com) — research reports at [`murdarch.com/reports/`](https://murdarch.com/reports/).
