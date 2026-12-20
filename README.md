@@ -11,6 +11,7 @@ Clean-room rerun and stress-testing harness for quantitative and multimodal LLM/
 - **Wave 2 — Visual Candlestick & Technical-Indicator VLM Audit ([`wave2_visual_vlm/`](wave2_visual_vlm/)):**
   - **49,920 multimodal VLM/LLM calls (`21,840` bar decisions, `57.5M` tokens)** across `Qwen/Qwen3.8-Flash-Next-FP8` and `google/gemma-4-26B-A4B-it` strictly post-weight-release (`t > 2026-08-27`), testing `QuantAgent` (`arXiv:2509.09995v4` + dropped-volume restoration), `MultiScale_VLM` (`arXiv:2604.12659v1`), `VISTA` (`arXiv:2505.18570v4`), composite `100.00`-rebased chart masking, execution-clock cliffs, and zero-LLM technical baselines.
   - **Full five-table report & `<2s` offline receipt verifier:** [`wave2_visual_vlm/README.md`](wave2_visual_vlm/README.md) · [`wave2_visual_vlm/artifacts/visual_vlm_audit_report.md`](wave2_visual_vlm/artifacts/visual_vlm_audit_report.md)
+  - **Working paper (`alphaXiv` AI Track):** [`alphaxiv.org/abs/2612.qfin-audit-visual-candlestick-vlm-trading-agents`](https://www.alphaxiv.org/abs/2612.qfin-audit-visual-candlestick-vlm-trading-agents)
   - **Research report (Signal Cabinet):** [`murdarch.com/reports/qfin-audit-visual-vlm/`](https://murdarch.com/reports/qfin-audit-visual-vlm/)
 
 ## What Wave 1 (Root Directory) Does

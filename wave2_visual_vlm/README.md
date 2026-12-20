@@ -5,6 +5,9 @@ Clean-room MIT reproduction package for **Wave 2** of [`qfin-audit`](../README.m
 - **`Qwen/Qwen3.8-Flash-Next-FP8`** (snapshot `970c569ada`, `T_weights = 2026-08-27T05:04Z`)
 - **`google/gemma-4-26B-A4B-it`** (snapshot `4d7ae4984b`, `T_weights = 2026-07-20T16:42Z`)
 
+- **Working paper (`alphaXiv` AI Track):** [`alphaxiv.org/abs/2612.qfin-audit-visual-candlestick-vlm-trading-agents`](https://www.alphaxiv.org/abs/2612.qfin-audit-visual-candlestick-vlm-trading-agents)
+- **Research report (Signal Cabinet):** [`murdarch.com/reports/qfin-audit-visual-vlm/`](https://murdarch.com/reports/qfin-audit-visual-vlm/)
+
 ## Evaluated Arms & Scope
 
 All 7 evaluated VLM/LLM arms are standardized next-bar policy adapters inspired by three 2025–2026 multimodal chart-trading papers (`QuantAgent` / `QuantHarness`, Xiong et al. `arXiv:2509.09995v4` at commit `2e64c7befa75`; `MultiScale_VLM`, Hu et al. `arXiv:2604.12659v1`; `VISTA_CoT`, Khezresmaeilzadeh et al. `arXiv:2505.18570v4`), benchmarked against 3 zero-LLM classical technical rules (`MACD`, `SMA20+RSI`, `Donchian-20`) and costed constant-weight `Passive_BuyAndHold` portfolios across:
