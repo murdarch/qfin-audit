@@ -1,0 +1,225 @@
+{
+  "schema": "qfin-audit-visual-manifest/v2",
+  "generated_at_utc": "2026-12-19T20:26:28Z",
+  "evaluated_model_cutoffs": {
+    "Qwen/Qwen3.8-Flash-Next-FP8": {
+      "pinned_snapshot": "970c569adaca6b35532111fd6b27351b2baefe50",
+      "hf_commit_utc": "2026-08-27T05:04:18Z",
+      "strict_post_weight_start": "2026-08-28"
+    },
+    "google/gemma-4-26B-A4B-it": {
+      "pinned_snapshot": "4d7ae4984b7d",
+      "hf_commit_utc": "2026-07-20T16:42:12Z",
+      "strict_post_weight_start": "2026-07-21"
+    }
+  },
+  "panels": {
+    "panel_a_intraday": [
+      "SPY",
+      "QQQ",
+      "BTC",
+      "CL"
+    ],
+    "panel_b_daily_12": [
+      "NVDA",
+      "META",
+      "AMZN",
+      "LLY",
+      "CAT",
+      "JPM",
+      "XOM",
+      "WMT",
+      "INTC",
+      "PYPL",
+      "PFE",
+      "NKE"
+    ]
+  },
+  "file_count": 23,
+  "files": [
+    {
+      "file": "data/raw/p2_daily_NVDA.csv",
+      "source": "yahoo:NVDA:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "693dce1ee836212b6d305254df359bbae7586218ba2b8d1afdf89822d2c76f76"
+    },
+    {
+      "file": "data/raw/p2_daily_META.csv",
+      "source": "yahoo:META:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "a4ae705e46d823a212f8efea6d19dfed1e45d6ff6dbfca6cae5138c778098ea7"
+    },
+    {
+      "file": "data/raw/p2_daily_AMZN.csv",
+      "source": "yahoo:AMZN:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "4355a7198ad37724d3aba25f564709b35ae3a905ace4c9c0cedc3d4f642b1cad"
+    },
+    {
+      "file": "data/raw/p2_daily_LLY.csv",
+      "source": "yahoo:LLY:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "be5add909bd737cc64a675aa16143d624f0519d6120364d53a73bafa185fcbbd"
+    },
+    {
+      "file": "data/raw/p2_daily_CAT.csv",
+      "source": "yahoo:CAT:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "c7b426ecd1bf1adcc94840225a9ee89403737399253a54df2a48612939077c60"
+    },
+    {
+      "file": "data/raw/p2_daily_JPM.csv",
+      "source": "yahoo:JPM:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "fa3a3b17d07a2b20fbad8d8a6e31f965502e22c1e2190aefff0fbde21de32461"
+    },
+    {
+      "file": "data/raw/p2_daily_XOM.csv",
+      "source": "yahoo:XOM:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "e031b6eee8a5221bc8156ad670f174adcc347ad88a4e143ac8f9ea00177527ab"
+    },
+    {
+      "file": "data/raw/p2_daily_WMT.csv",
+      "source": "yahoo:WMT:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "0d870f14ff2014a8b10b8629bae9d4d6f921227ce40c397d5bb47df61e47571d"
+    },
+    {
+      "file": "data/raw/p2_daily_INTC.csv",
+      "source": "yahoo:INTC:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "3b1abec60ec9c3facdeeb088cb9287fdebcc4e06499a9be77f924d2d6d1d71df"
+    },
+    {
+      "file": "data/raw/p2_daily_PYPL.csv",
+      "source": "yahoo:PYPL:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "6b99a79ee245b0748caef7dfe7ae1037ba3b69cc891892174f4dbd90c9c9574f"
+    },
+    {
+      "file": "data/raw/p2_daily_PFE.csv",
+      "source": "yahoo:PFE:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "33ed8ee35bb4d8269f6287a6dc70bbf2b0f90689d40c20d422cf4c2648ad5d88"
+    },
+    {
+      "file": "data/raw/p2_daily_NKE.csv",
+      "source": "yahoo:NKE:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "af7874fc8d62aab52c9455f65b15dad6b04ae6d7c30131cb4df13c0b79781a26"
+    },
+    {
+      "file": "data/raw/p2_daily_SPY.csv",
+      "source": "yahoo:SPY:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "2873b5b70d0b6dbb5b7bd45c118ea7e4247b05cc1ff807f5e7648d4b52595b00"
+    },
+    {
+      "file": "data/raw/p2_daily_QQQ.csv",
+      "source": "yahoo:QQQ:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "7b5ef32911785419d2803651c7c48ca1dfadfd731916080d7c1e09e2143120fe"
+    },
+    {
+      "file": "data/raw/p2_daily_IRX.csv",
+      "source": "yahoo:^IRX:1d",
+      "rows": 994,
+      "start": "2023-01-03",
+      "end": "2026-12-17",
+      "sha256": "ee501610a69cd3b51d4783123e2f7a8fbc1a7fe63bbbb12f265e762192c048b3"
+    },
+    {
+      "file": "data/raw/p2_SPY_1h.csv",
+      "source": "yahoo:SPY:1h",
+      "rows": 528,
+      "start": "2026-09-01 13:30:00",
+      "end": "2026-12-17 20:30:00",
+      "sha256": "aad891ce79432f7f19a921c2225ceb19b00c94ce8d2a3216e53fb7a5484e3082"
+    },
+    {
+      "file": "data/raw/p2_SPY_4h.csv",
+      "source": "derived_4h_from:SPY:1h",
+      "rows": 184,
+      "start": "2026-09-01 12:00:00",
+      "end": "2026-12-17 20:00:00",
+      "sha256": "3b8054835ede9d732478255fe7335578d92d42cb6659cf39b0237540ab89bfbc"
+    },
+    {
+      "file": "data/raw/p2_QQQ_1h.csv",
+      "source": "yahoo:QQQ:1h",
+      "rows": 528,
+      "start": "2026-09-01 13:30:00",
+      "end": "2026-12-17 20:30:00",
+      "sha256": "d8ee73c69edc775b28fc5269ed5ae9ef5504f87be4d1762518fafb82ce891007"
+    },
+    {
+      "file": "data/raw/p2_QQQ_4h.csv",
+      "source": "derived_4h_from:QQQ:1h",
+      "rows": 184,
+      "start": "2026-09-01 12:00:00",
+      "end": "2026-12-17 20:00:00",
+      "sha256": "5a9ef640631d700e6ee0e212e46e157631c176868f6a952bb8dea9411d47b35d"
+    },
+    {
+      "file": "data/raw/p2_BTC_1h.csv",
+      "source": "yahoo:BTC-USD:1h",
+      "rows": 2592,
+      "start": "2026-09-01 00:00:00",
+      "end": "2026-12-17 23:00:00",
+      "sha256": "1746ea19cb7e9b4cd4d56dbc1e6f060270f116ce96ee52363a93dfffc83a5372"
+    },
+    {
+      "file": "data/raw/p2_BTC_4h.csv",
+      "source": "derived_4h_from:BTC-USD:1h",
+      "rows": 648,
+      "start": "2026-09-01 00:00:00",
+      "end": "2026-12-17 20:00:00",
+      "sha256": "dcda59ecb7f4f00768c66510f683e5b1d82e8c8f298812d32119d1324b314af1"
+    },
+    {
+      "file": "data/raw/p2_CL_1h.csv",
+      "source": "yahoo:CL=F:1h",
+      "rows": 1734,
+      "start": "2026-09-01 04:00:00",
+      "end": "2026-12-18 04:00:00",
+      "sha256": "11a65671e940fb4045db624a17349a11785d94f2cc0f578c3e98e09aa6d8a459"
+    },
+    {
+      "file": "data/raw/p2_CL_4h.csv",
+      "source": "derived_4h_from:CL=F:1h",
+      "rows": 468,
+      "start": "2026-09-01 04:00:00",
+      "end": "2026-12-18 04:00:00",
+      "sha256": "ad0c60412564727afee1dba0382aef875e4406e733a2a5a1829d77321f2ef56c"
+    }
+  ]
+}

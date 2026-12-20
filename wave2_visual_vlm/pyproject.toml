@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qfin-audit-llm"
+version = "0.1.0"
+description = "Executable 4-gate audit harness for arXiv LLM and multi-agent trading frameworks (pretraining recall masking, execution-clock lag, strict post-weight-release OOS, and compute-drag bps)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "Pillow>=10.0",
+    "requests>=2.31",
+    "yfinance>=0.2.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
